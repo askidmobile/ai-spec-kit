@@ -21,3 +21,4 @@ node_modules/
 # Local install/test artifacts
 .test/
 .local/
+.zcode/
