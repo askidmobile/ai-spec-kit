@@ -2,6 +2,8 @@
 
 [English version](./README.md)
 
+[Telegram-канал](https://t.me/ArchTeamAI) · [X (Twitter)](https://x.com/askid_mobile)
+
 Переносимый набор slash-команд и скилов, который приносит **spec-driven
 workflow** — `brief → spec → plan → implement → review` — плюс несколько
 полезных утилит (`tasks`, `commit`, `wiki-*`) в любой markdown-совместимый
